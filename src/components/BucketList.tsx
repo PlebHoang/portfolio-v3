@@ -281,7 +281,7 @@ export const BucketList: React.FC = () => {
 
       {/* Propose Modal */}
       {isModalOpen && (
-        <div className="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+        <div className="fixed inset-0 bg-black/50 backdrop-blur-sm z-[70] flex items-center justify-center p-4">
           <div className="bg-white border-2 border-black rounded-2xl p-6 max-w-md w-full shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] space-y-4">
             <div className="flex items-center justify-between border-b border-[#d4d4d0] pb-3">
               <h3 className="font-display font-black text-base uppercase tracking-tight">Propose a Challenge</h3>

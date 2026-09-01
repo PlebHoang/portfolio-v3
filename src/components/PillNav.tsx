@@ -64,7 +64,7 @@ export const PillNav: React.FC<PillNavProps> = ({ onOpenPalette }) => {
   if (!visible) return null;
 
   return (
-    <nav className="fixed bottom-4 sm:bottom-6 left-1/2 -translate-x-1/2 z-50 flex items-center max-w-[calc(100vw-1.5rem)] overflow-x-auto scrollbar-none gap-0.5 sm:gap-1 p-1 sm:p-1.5 bg-[#111111]/90 backdrop-blur-md border border-white/10 rounded-full shadow-2xl transition-all duration-300">
+    <nav className="fixed bottom-4 sm:bottom-6 left-1/2 -translate-x-1/2 z-40 flex items-center max-w-[calc(100vw-1.5rem)] overflow-x-auto scrollbar-none gap-0.5 sm:gap-1 p-1 sm:p-1.5 bg-[#111111]/90 backdrop-blur-md border border-white/10 rounded-full shadow-2xl transition-all duration-300">
       {sections.map((id, index) => {
         const label = id === "hero" ? "Top" : id === "bucket" ? "Bucket" : id;
         return (

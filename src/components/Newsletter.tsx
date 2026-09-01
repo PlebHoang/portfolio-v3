@@ -55,9 +55,9 @@ export default function Newsletter() {
     <>
       <CustomCursor />
       <div className="min-h-screen bg-[#F7F6F3] text-[#111111] selection:bg-black selection:text-white relative">
-        <div className="pointer-events-none fixed inset-0 opacity-[0.018] bg-[radial-gradient(#000_1px,transparent_1px)] [background-size:24px_24px] z-40" />
+        <div className="pointer-events-none fixed inset-0 opacity-[0.018] bg-[radial-gradient(#000_1px,transparent_1px)] [background-size:24px_24px] z-10" />
 
-        <header className="sticky top-0 w-full z-40 bg-[#F7F6F3]/80 backdrop-blur-md border-b border-[#d4d4d0]">
+        <header className="sticky top-0 w-full z-30 bg-[#F7F6F3]/80 backdrop-blur-md border-b border-[#d4d4d0]">
           <div className="max-w-7xl mx-auto px-6 md:px-10 py-4 flex items-center justify-between">
             <Link to="/" className="flex items-center gap-2 text-sm font-sans font-bold uppercase tracking-wider hover:opacity-75 transition-opacity">
               <ArrowLeft className="w-4 h-4" />

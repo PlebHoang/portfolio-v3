@@ -449,9 +449,6 @@ export default function App() {
         stepProgress={spotStep}
       />
 
-      {/* Item Details Drawer */}
-      <ItemDrawer item={selectedItem} onClose={() => setSelectedItem(null)} />
-
       {/* Command Palette */}
       <CommandPalette
         isOpen={showPalette}
@@ -466,10 +463,10 @@ export default function App() {
 
       <div className="min-h-screen flex flex-col justify-between selection:bg-black selection:text-white relative bg-[#F7F6F3]">
         {/* Subtle dot-grid texture overlay */}
-        <div className="pointer-events-none fixed inset-0 opacity-[0.025] sm:opacity-[0.055] md:opacity-[0.065] bg-[radial-gradient(#000_1px,transparent_1px)] [background-size:24px_24px] z-40" />
+        <div className="pointer-events-none fixed inset-0 opacity-[0.025] sm:opacity-[0.055] md:opacity-[0.065] bg-[radial-gradient(#000_1px,transparent_1px)] [background-size:24px_24px] z-10" />
 
         {/* ── HEADER ── */}
-        <motion.header style={{ boxShadow: headerShadow }} className="sticky top-0 w-full z-50 bg-[#F7F6F3]/80 backdrop-blur-md border-b border-[#d4d4d0]">
+        <motion.header style={{ boxShadow: headerShadow }} className="sticky top-0 w-full z-30 bg-[#F7F6F3]/80 backdrop-blur-md border-b border-[#d4d4d0]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-10 py-3.5 sm:py-4 flex items-center justify-between">
             <button
               onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
@@ -834,6 +831,7 @@ export default function App() {
         <DesignGrid isVisible={showGrid} />
 
         {/* ── DRAWERS ── */}
+        <ItemDrawer item={selectedItem} onClose={() => setSelectedItem(null)} />
         <AboutDrawer isOpen={isAboutOpen} onClose={() => setIsAboutOpen(false)} />
         <ContactDrawer isOpen={isContactOpen} onClose={() => setIsContactOpen(false)} />
       </div>
